@@ -1,1 +1,10 @@
-*.log
+# Logs
+logs/*.log
+
+# Mail folders
+Maildir/
+*.mail
+*.mbox
+
+# Temporary files
+*.tmp
