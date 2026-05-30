@@ -2,7 +2,7 @@
 
 ## Overview
 
-This project monitors Linux server CPU usage and sends an email alert whenever CPU usage exceeds 80%.
+This project monitors Linux server CPU usage and sends an email alert whenever CPU usage exceeds 50%.
 
 ## Technologies Used
 
