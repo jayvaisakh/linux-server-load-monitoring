@@ -1,7 +1,7 @@
 #!/bin/bash
 
 THRESHOLD=50
-EMAIL="vaisakh.jayan@akumenbyq.com"
+EMAIL="your-email@example.com"
 LOGFILE="$HOME/linux-server-load-monitoring/logs/cpu_alert.log"
 
 mkdir -p "$HOME/linux-server-load-monitoring/logs"
